@@ -133,7 +133,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.memtrack@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.memtrack@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.power.stats@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power.stats@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.sensors@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/camera.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.rc \
@@ -145,7 +144,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/factorybsp_service_sprd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/factorybsp_service_sprd.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/factorytest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/factorytest.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/grdm_hal.default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/grdm_hal.default.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/hostapd.android.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hostapd.android.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.gps.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.leddrv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.leddrv.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.md.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.md.rc \
@@ -523,7 +521,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service.trusty.xml \
     android.hardware.power.stats@1.0-service-mock.xml \
     android.hardware.thermal@2.0-service.xml \
-    android.hardware.wifi.hostapd.xml \
     manifest.xml \
     manifest_android.hardware.drm@1.3-service.clearkey.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
@@ -568,7 +565,6 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack@1.0-service \
     android.hardware.power.stats@1.0-service.mock \
     android.hardware.sensors@1.0-service \
-    hostapd \
     interfaces.factoryInterface@1.0-service \
     rild_ums \
     samsung.software.media.c2@1.0-service \
@@ -588,7 +584,6 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.thermal@2.0-service \
     vendor.sprd.hardware.trusty@1.0-service \
     vendor.sprd.hardware.wcn@1.0-service \
-    wpa_supplicant \
     hwsim.json \
     hwsim_case.json \
     idlestat \
