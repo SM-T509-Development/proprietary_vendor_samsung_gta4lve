@@ -398,6 +398,8 @@ PRODUCT_PACKAGES += \
     hwcomposer.ums512 \
     memtrack.ums512 \
     sensors.ums512 \
+    vendor.sprd.hardware.connmgr@1.0-impl \
+    vendor.sprd.hardware.cplog_connmgr@1.0-impl \
     vendor.sprd.hardware.enhance@1.0-impl \
     vendor.sprd.hardware.thermal@2.0-impl \
     vendor.sprd.hardware.trusty@1.0-impl \
@@ -429,6 +431,7 @@ PRODUCT_PACKAGES += \
     libbokeh_depth \
     libbokeh_gaussian \
     libbokeh_gaussian_cap \
+    libbt-sprd_suite \
     libceres_online \
     libdav1d \
     libdeflicker \
@@ -495,6 +498,7 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.gnss@2.0-impl \
     libSecC2ComponentStore \
     libanc_faceid \
+    libengbt \
     libgrdm \
     libhwc2onfbadapter \
     libkernelbootcp.trusty \
