@@ -146,7 +146,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/grdm_hal.default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/grdm_hal.default.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.gps.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.leddrv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.leddrv.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.md.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.md.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.ramplus.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.ramplus.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.sprd_flash.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.sprd_flash.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.sprd_vdsp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.sprd_vdsp.rc \
