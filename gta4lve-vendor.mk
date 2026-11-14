@@ -402,6 +402,7 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.enhance@1.0-impl \
     vendor.sprd.hardware.thermal@2.0-impl \
     vendor.sprd.hardware.trusty@1.0-impl \
+    vendor.sprd.hardware.wcn@1.0-impl \
     libBokeh2Frames \
     libDefog \
     libDualCam_OnliCalib \
@@ -472,6 +473,7 @@ PRODUCT_PACKAGES += \
     libtensorflowlite_c \
     libumnn \
     libverify \
+    libwcn-vendor \
     libyuv420_scaler \
     vendor.sprd.hardware.connmgr@1.0 \
     vendor.sprd.hardware.cplog_connmgr@1.0 \
