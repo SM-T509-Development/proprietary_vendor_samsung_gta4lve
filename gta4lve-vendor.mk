@@ -390,6 +390,7 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@4.0-impl-arm \
     android.hardware.memtrack@1.0-impl \
     android.hardware.sensors@1.0-impl \
+    camera.ums512 \
     dpu.ums512 \
     enhance.ums512 \
     gps.default \
@@ -412,6 +413,7 @@ PRODUCT_PACKAGES += \
     libSegLite \
     libSegLiteMNN \
     libSprdImageFilter \
+    libSprdMfnrAdapter \
     libTfliteWrapper \
     libWT \
     libWhite_point_shift \
@@ -429,10 +431,23 @@ PRODUCT_PACKAGES += \
     libawb1 \
     libawb3.2 \
     libbokeh_depth \
+    libbokeh_depth_adapter \
     libbokeh_gaussian \
+    libbokeh_gaussian_adapter \
     libbokeh_gaussian_cap \
     libbt-sprd_suite \
+    libcam_ipmpro \
+    libcam_otp_parser \
+    libcambr \
+    libcamcommon \
+    libcamdfa \
+    libcamdrv \
+    libcamlpt \
+    libcamoem \
+    libcampm \
+    libcamsensor \
     libceres_online \
+    libcppdrv \
     libdav1d \
     libdeflicker \
     libdfa \
@@ -441,13 +456,21 @@ PRODUCT_PACKAGES += \
     libhwc2on1adapter \
     libinfo \
     libinterface \
+    libispalg \
     libiwnpi \
+    libjpeg_hw_sprd \
+    libjpegenc_sw_sprd \
+    libkey \
     liblightportrait \
     liblsc \
     liblte \
     libmemion \
+    libmempool \
     libmfnr \
     libomx_cabc_sprd \
+    libotp_general \
+    libparam_n29_c8490_rear_dmegc \
+    libparam_n29_hi556_front_shineTech \
     libpdalgo \
     libportrait_scene_cap \
     libportrait_scene_prev \
@@ -456,22 +479,37 @@ PRODUCT_PACKAGES += \
     libremosaiclib \
     libsecnativefeature \
     libsecure_storage \
+    libsensor_n29_c8490_rear_dmegc \
+    libsensor_n29_gc5035_front_cxt \
+    libsensor_n29_gc8034_rear_cxt \
+    libsensor_n29_hi556_front_shineTech \
     libsensorlistcfg \
+    libsensorndkbridge \
     libsensorsdrvcfg \
     libsprd_portrait_cap \
+    libsprd_portrait_cap_adapter \
     libsprdaic \
     libsprdbokeh \
+    libsprdbokeh_adapter \
+    libsprdcamalgassist \
     libsprddepth \
+    libsprddepthadapter \
     libsprdee \
     libsprdfa \
     libsprdfacebeautyfdr \
     libsprdfarcnn \
     libsprdfd \
+    libsprdfd_hw \
     libsprdlsc \
+    libsprdportraitsceneadapter \
     libsprdscenedetect \
     libsprdwarp \
+    libsprdwarpadapter \
+    libsprdwtadapter \
     libtensorflowlite_c \
     libumnn \
+    libvcm_n29_cn3927e \
+    libvcm_n29_fp5510e \
     libverify \
     libwcn-vendor \
     libwifi-hal \
@@ -500,6 +538,7 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.gnss@2.0-impl \
     libSecC2ComponentStore \
     libanc_faceid \
+    libcamperf \
     libengbt \
     libgrdm \
     libhwc2onfbadapter \
