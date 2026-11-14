@@ -133,6 +133,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.memtrack@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.memtrack@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.power.stats@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power.stats@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.sensors@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors@1.0-service.rc \
+    vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.wifi@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/camera.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.rc \
@@ -474,6 +475,7 @@ PRODUCT_PACKAGES += \
     libumnn \
     libverify \
     libwcn-vendor \
+    libwifi-hal \
     libyuv420_scaler \
     vendor.sprd.hardware.connmgr@1.0 \
     vendor.sprd.hardware.cplog_connmgr@1.0 \
@@ -526,6 +528,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service.trusty.xml \
     android.hardware.power.stats@1.0-service-mock.xml \
     android.hardware.thermal@2.0-service.xml \
+    android.hardware.wifi@1.0-service.xml \
     manifest.xml \
     manifest_android.hardware.drm@1.3-service.clearkey.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
@@ -570,6 +573,7 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack@1.0-service \
     android.hardware.power.stats@1.0-service.mock \
     android.hardware.sensors@1.0-service \
+    android.hardware.wifi@1.0-service \
     interfaces.factoryInterface@1.0-service \
     rild_ums \
     samsung.software.media.c2@1.0-service \
