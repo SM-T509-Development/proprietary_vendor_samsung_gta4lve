@@ -354,8 +354,14 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/vdsp_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/vdsp_firmware.bin \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/warp_cadence.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/warp_cadence.bin \
     vendor/samsung/gta4lve/proprietary/vendor/lib/android.hardware.audio.common@6.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@6.0-util.so \
+    vendor/samsung/gta4lve/proprietary/vendor/lib/libcodec2_hidl@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hidl@1.0.so \
+    vendor/samsung/gta4lve/proprietary/vendor/lib/libcodec2_hidl@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hidl@1.1.so \
+    vendor/samsung/gta4lve/proprietary/vendor/lib/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vndk.so \
     vendor/samsung/gta4lve/proprietary/vendor/lib/libstagefright_omx_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_omx_vendor.so \
     vendor/samsung/gta4lve/proprietary/vendor/lib64/android.hardware.audio.common@2.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@2.0-util.so \
+    vendor/samsung/gta4lve/proprietary/vendor/lib64/libcodec2_hidl@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.0.so \
+    vendor/samsung/gta4lve/proprietary/vendor/lib64/libcodec2_hidl@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.1.so \
+    vendor/samsung/gta4lve/proprietary/vendor/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
     vendor/samsung/gta4lve/proprietary/vendor/logo/logo_1000x200.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_1000x200.rgba \
     vendor/samsung/gta4lve/proprietary/vendor/logo/logo_100x20.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_100x20.rgba \
     vendor/samsung/gta4lve/proprietary/vendor/logo/logo_300x60.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_300x60.rgba \
