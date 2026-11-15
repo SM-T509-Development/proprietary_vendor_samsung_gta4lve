@@ -29,7 +29,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/bin/power/tops/readme:$(TARGET_COPY_OUT_VENDOR)/bin/power/tops/readme \
     vendor/samsung/gta4lve/proprietary/vendor/bin/power/total/readme:$(TARGET_COPY_OUT_VENDOR)/bin/power/total/readme \
     vendor/samsung/gta4lve/proprietary/vendor/etc/BBAT.conf:$(TARGET_COPY_OUT_VENDOR)/etc/BBAT.conf \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/NotoSansCJK-Regular-sprd.ttc:$(TARGET_COPY_OUT_VENDOR)/etc/NotoSansCJK-Regular-sprd.ttc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/PCBA.conf:$(TARGET_COPY_OUT_VENDOR)/etc/PCBA.conf \
     vendor/samsung/gta4lve/proprietary/vendor/etc/SWPACInfo.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SWPACInfo.txt \
     vendor/samsung/gta4lve/proprietary/vendor/etc/a2dp_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration.xml \
@@ -129,12 +128,10 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.1-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.memtrack@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.memtrack@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.power.stats@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power.stats@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.sensors@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.wifi@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/camera.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/connmgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/connmgr.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/cp_diskserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cp_diskserver.rc \
@@ -152,7 +149,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.vendor.rilchip.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.rilchip.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.vendor.rilcommon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.rilcommon.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/init.vendor.sysfw.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sysfw.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/mlogservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mlogservice.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/modem_control.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modem_control.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/nhMonitorCtrl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nhMonitorCtrl.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/phasecheckserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/phasecheckserver.rc \
@@ -172,22 +168,14 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.sem@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.sem@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.widevine.keyprov@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.sysinput@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.sysinput@1.2-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.cplog_connmgr@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.cplog_connmgr@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.cplog_svc@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.cplog_svc@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.log@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.log@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.network@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.network@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.thermal@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.thermal@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.trusty@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.trusty@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.wcn@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.wcn@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor_flash_recovery.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor_flash_recovery.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vndservicemanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vndservicemanager.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/wcn.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wcn.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/yloglite.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/yloglite.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/locale/plmn_delta_eng.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_eng.bin \
     vendor/samsung/gta4lve/proprietary/vendor/etc/locale/plmn_delta_zh-rCN.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rCN.bin \
     vendor/samsung/gta4lve/proprietary/vendor/etc/locale/plmn_delta_zh-rHK.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rHK.bin \
@@ -204,7 +192,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/media_codecs_performance_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_c2.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/media_profiles_turnkey.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_turnkey.xml \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/mkshrc:$(TARGET_COPY_OUT_VENDOR)/etc/mkshrc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mlogservice.conf:$(TARGET_COPY_OUT_VENDOR)/etc/mlogservice.conf \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/CommonConf.json:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/CommonConf.json \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/CommonParam.json:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/CommonParam.json \
@@ -227,10 +214,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/SSAta.json:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/SSAta.json \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/customerAta.json:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/customerAta.json \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/factoryInterfaceConfig.json:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/factoryInterfaceConfig.json \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/fenzao.wav:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/fenzao.wav \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/rec.wav:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/rec.wav \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/smartpa.wav:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/smartpa.wav \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/mmigroup/spk.wav:$(TARGET_COPY_OUT_VENDOR)/etc/mmigroup/spk.wav \
     vendor/samsung/gta4lve/proprietary/vendor/etc/modem_cp_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/modem_cp_info.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/modem_sp_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/modem_sp_info.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/mtu-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mtu-conf.xml \
@@ -277,11 +260,8 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/spirentroot.cer:$(TARGET_COPY_OUT_VENDOR)/etc/spirentroot.cer \
     vendor/samsung/gta4lve/proprietary/vendor/etc/sprd_hdr_tuning.param:$(TARGET_COPY_OUT_VENDOR)/etc/sprd_hdr_tuning.param \
     vendor/samsung/gta4lve/proprietary/vendor/etc/sprd_performance_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sprd_performance_config.xml \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/stability/std.mp3:$(TARGET_COPY_OUT_VENDOR)/etc/stability/std.mp3 \
     vendor/samsung/gta4lve/proprietary/vendor/etc/supl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/supl.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/sysconfig/partner-apex-vendor-allowlist.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/partner-apex-vendor-allowlist.xml \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/tf_models/PortraitSegHP.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/tf_models/PortraitSegHP.tflite \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/tf_models/PortraitSegLP.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/tf_models/PortraitSegLP.tflite \
     vendor/samsung/gta4lve/proprietary/vendor/etc/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal.conf \
     vendor/samsung/gta4lve/proprietary/vendor/etc/traceconfig.txt:$(TARGET_COPY_OUT_VENDOR)/etc/traceconfig.txt \
     vendor/samsung/gta4lve/proprietary/vendor/etc/uniber.conf:$(TARGET_COPY_OUT_VENDOR)/etc/uniber.conf \
@@ -302,11 +282,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi_board_config_aa.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi_board_config_aa.ini \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi_board_config_ce.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi_board_config_ce.ini \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi_board_config_fcc.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi_board_config_fcc.ini \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/ylog.conf.debug:$(TARGET_COPY_OUT_VENDOR)/etc/ylog.conf.debug \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/ylog.conf.user:$(TARGET_COPY_OUT_VENDOR)/etc/ylog.conf.user \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/yloglite.conf:$(TARGET_COPY_OUT_VENDOR)/etc/yloglite.conf \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/yloglitesource.conf:$(TARGET_COPY_OUT_VENDOR)/etc/yloglitesource.conf \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/ylogsource.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ylogsource.conf \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/00000000-0000-0000-0000-495354535449.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/00000000-0000-0000-0000-495354535449.elf \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/00000000-0000-0000-0000-496343475244.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/00000000-0000-0000-0000-496343475244.elf \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/00000000-0000-0000-0000-4b45594d5354.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/00000000-0000-0000-0000-4b45594d5354.elf \
@@ -362,15 +337,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/lib64/libcodec2_hidl@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.0.so \
     vendor/samsung/gta4lve/proprietary/vendor/lib64/libcodec2_hidl@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.1.so \
     vendor/samsung/gta4lve/proprietary/vendor/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/logo_1000x200.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_1000x200.rgba \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/logo_100x20.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_100x20.rgba \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/logo_300x60.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_300x60.rgba \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/logo_600x120.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_600x120.rgba \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/logo_800x160.rgba:$(TARGET_COPY_OUT_VENDOR)/logo/logo_800x160.rgba \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/time_vert_100x50x13.yuv:$(TARGET_COPY_OUT_VENDOR)/logo/time_vert_100x50x13.yuv \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/time_vert_24x12x13.yuv:$(TARGET_COPY_OUT_VENDOR)/logo/time_vert_24x12x13.yuv \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/time_vert_48x24x13.yuv:$(TARGET_COPY_OUT_VENDOR)/logo/time_vert_48x24x13.yuv \
-    vendor/samsung/gta4lve/proprietary/vendor/logo/time_vert_72x36x13.yuv:$(TARGET_COPY_OUT_VENDOR)/logo/time_vert_72x36x13.yuv \
     vendor/samsung/gta4lve/proprietary/vendor/media/audio_sample.pcm:$(TARGET_COPY_OUT_VENDOR)/media/audio_sample.pcm \
     vendor/samsung/gta4lve/proprietary/vendor/media/engtest_sample.pcm:$(TARGET_COPY_OUT_VENDOR)/media/engtest_sample.pcm \
     vendor/samsung/gta4lve/proprietary/vendor/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/ueventd.rc \
@@ -396,7 +362,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@6.0-impl \
     android.hardware.graphics.allocator@4.0-impl-arm \
     android.hardware.graphics.mapper@4.0-impl-arm \
-    android.hardware.memtrack@1.0-impl \
     android.hardware.sensors@1.0-impl \
     camera.ums512 \
     dpu.ums512 \
@@ -404,10 +369,8 @@ PRODUCT_PACKAGES += \
     gps.default \
     gsp.ums512 \
     hwcomposer.ums512 \
-    memtrack.ums512 \
     sensors.ums512 \
     vendor.sprd.hardware.connmgr@1.0-impl \
-    vendor.sprd.hardware.cplog_connmgr@1.0-impl \
     vendor.sprd.hardware.enhance@1.0-impl \
     vendor.sprd.hardware.thermal@2.0-impl \
     vendor.sprd.hardware.trusty@1.0-impl \
@@ -460,6 +423,7 @@ PRODUCT_PACKAGES += \
     libdeflicker \
     libdfa \
     libflash \
+    libgnssmgt \
     libgyrostab \
     libhwc2on1adapter \
     libinfo \
@@ -469,6 +433,10 @@ PRODUCT_PACKAGES += \
     libjpeg_hw_sprd \
     libjpegenc_sw_sprd \
     libkey \
+    liblcsagent \
+    liblcscp \
+    liblcsmgt \
+    liblcswbxml2 \
     liblightportrait \
     liblsc \
     liblte \
@@ -514,6 +482,7 @@ PRODUCT_PACKAGES += \
     libsprdwarp \
     libsprdwarpadapter \
     libsprdwtadapter \
+    libsupl \
     libtensorflowlite_c \
     libumnn \
     libvcm_n29_cn3927e \
@@ -523,11 +492,7 @@ PRODUCT_PACKAGES += \
     libwifi-hal \
     libyuv420_scaler \
     vendor.sprd.hardware.connmgr@1.0 \
-    vendor.sprd.hardware.cplog_connmgr@1.0 \
-    vendor.sprd.hardware.cplog_svc@1.0 \
     vendor.sprd.hardware.enhance@1.0 \
-    vendor.sprd.hardware.log@1.0 \
-    vendor.sprd.hardware.network@1.0 \
     vendor.sprd.hardware.radio@1.0 \
     vendor.sprd.hardware.thermal@1.0 \
     vendor.sprd.hardware.thermal@2.0 \
@@ -562,9 +527,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.miscpower@2.0 \
     vendor.samsung.hardware.security.drk@2.0 \
     vendor.samsung.hardware.security.vaultkeeper@2.0 \
-    vendor.samsung.hardware.sysinput@1.0 \
-    vendor.samsung.hardware.sysinput@1.1 \
-    vendor.samsung.hardware.sysinput@1.2 \
     3d_lut.xml \
     abc.xml \
     bld.xml \
@@ -589,15 +551,11 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.thermal@2.0-service.xml \
     applypatch \
     audiodumpclient \
-    boringssl_self_test32 \
-    boringssl_self_test64 \
     btools \
     connmgr \
     connmgr_cli \
     cp_diskserver \
     cp_dump_dbg \
-    cplogctl \
-    cplogsvcctl \
     create_factory_efs_file \
     dcxsrv \
     engpc \
@@ -617,7 +575,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service.trusty \
     android.hardware.graphics.allocator@4.0-service \
     android.hardware.graphics.composer@2.1-service \
-    android.hardware.memtrack@1.0-service \
     android.hardware.power.stats@1.0-service.mock \
     android.hardware.sensors@1.0-service \
     android.hardware.wifi@1.0-service \
@@ -629,14 +586,9 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.miscpower@2.0-service \
     vendor.samsung.hardware.security.drk@2.0-service \
     vendor.samsung.hardware.security.sem@1.0-service \
-    vendor.samsung.hardware.sysinput@1.2-service \
     vendor.sprd.hardware.broadcastradio@2.0-service \
     vendor.sprd.hardware.connmgr@1.0-service \
-    vendor.sprd.hardware.cplog_connmgr@1.0-service \
-    vendor.sprd.hardware.cplog_svc@1.0-service \
     vendor.sprd.hardware.enhance@1.0-service \
-    vendor.sprd.hardware.log@1.0-service \
-    vendor.sprd.hardware.network@1.0-service \
     vendor.sprd.hardware.thermal@2.0-service \
     vendor.sprd.hardware.trusty@1.0-service \
     vendor.sprd.hardware.wcn@1.0-service \
@@ -646,7 +598,6 @@ PRODUCT_PACKAGES += \
     iod \
     iwnpi \
     json1_default.json \
-    mlogservice \
     modem_control \
     modem_ctrl_dbg \
     nhMonitorCtrl \
@@ -671,7 +622,6 @@ PRODUCT_PACKAGES += \
     tops \
     refnotify \
     rpmbserver \
-    slogmodem_vendor \
     sprdstorageproxyd \
     srtd \
     storkd \
@@ -682,10 +632,7 @@ PRODUCT_PACKAGES += \
     vaultkeeperd \
     vendor.samsung.hardware.security.vaultkeeper@2.0-service \
     vendor.samsung.hardware.security.widevine.keyprov@1.0-service \
-    wvkprov \
-    yloglite \
-    yloglitectl \
-    yloglitekat
+    wvkprov
 
 PRODUCT_PACKAGES += \
     libGLES_mali_libOpenCL_symlink32 \

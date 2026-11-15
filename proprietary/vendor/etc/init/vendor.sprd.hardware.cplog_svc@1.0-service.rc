@@ -1,5 +1,0 @@
-service vendor.sprd.hardware.cplog_svc@1.0-service /vendor/bin/hw/vendor.sprd.hardware.cplog_svc@1.0-service
-    class hal
-    user system
-    group system
-    interface vendor.sprd.hardware.cplog_svc@1.0::ISysLogControl default
