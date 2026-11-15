@@ -324,8 +324,11 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/PortraitSegLP_network.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/PortraitSegLP_network.bin \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/PortraitSegMP_cadence.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/PortraitSegMP_cadence.bin \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/PortraitSegMP_network.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/PortraitSegMP_network.bin \
+    vendor/samsung/gta4lve/proprietary/vendor/firmware/audio_structure:$(TARGET_COPY_OUT_VENDOR)/firmware/audio_structure \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/awinic_params.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/awinic_params.bin \
+    vendor/samsung/gta4lve/proprietary/vendor/firmware/cvs:$(TARGET_COPY_OUT_VENDOR)/firmware/cvs \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/dax_param.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dax_param.bin \
+    vendor/samsung/gta4lve/proprietary/vendor/firmware/dsp_vbc:$(TARGET_COPY_OUT_VENDOR)/firmware/dsp_vbc \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/face.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/face.elf \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/facebeauty_cadence.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/facebeauty_cadence.bin \
     vendor/samsung/gta4lve/proprietary/vendor/firmware/faceid_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/faceid_fw.bin \
@@ -519,6 +522,7 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.enhance@1.0 \
     vendor.sprd.hardware.log@1.0 \
     vendor.sprd.hardware.network@1.0 \
+    vendor.sprd.hardware.radio@1.0 \
     vendor.sprd.hardware.thermal@1.0 \
     vendor.sprd.hardware.thermal@2.0 \
     vendor.sprd.hardware.trusty@1.0 \
@@ -526,6 +530,7 @@ PRODUCT_PACKAGES += \
     vendor.unisoc.hardware.power-V1-ndk_platform \
     audio.primary.ums512 \
     awinic.audio.effect \
+    libalsa_utils \
     libaudiodump \
     libaudiomiscctl \
     libengpc_adapt \
