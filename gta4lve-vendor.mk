@@ -507,7 +507,6 @@ PRODUCT_PACKAGES += \
     libtinycompress_util \
     libunisocpreprocessing \
     android.hardware.graphics.composer@2.1-v30 \
-    android.hardware.graphics.composer@2.2-resources \
     android.hardware.gnss@2.1-impl \
     vendor.samsung.hardware.gnss@2.0-impl \
     libSecC2ComponentStore \
