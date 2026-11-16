@@ -121,7 +121,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/imsUserAgent.xml:$(TARGET_COPY_OUT_VENDOR)/etc/imsUserAgent.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.audio.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.cas@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.cas@1.2-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.drm@1.3-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.3-service.clearkey.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.3-service.widevine.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.dumpstate@1.1-service-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.dumpstate@1.1-service-lazy.rc \
@@ -533,7 +532,6 @@ PRODUCT_PACKAGES += \
     cms.xml \
     flash.xml \
     gamma.xml \
-    android.hardware.cas@1.2-service.xml \
     android.hardware.dumpstate@1.1-service-lazy.xml \
     android.hardware.gatekeeper@1.0-service.trusty.xml \
     android.hardware.power.stats@1.0-service-mock.xml \
@@ -568,7 +566,6 @@ PRODUCT_PACKAGES += \
     hal.json \
     android.hardware.audio.service \
     android.hardware.bluetooth@1.1-service.unisoc \
-    android.hardware.cas@1.2-service \
     android.hardware.drm@1.3-service.clearkey \
     android.hardware.drm@1.3-service.widevine \
     android.hardware.dumpstate@1.1-service-lazy \
