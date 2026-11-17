@@ -404,6 +404,7 @@ PRODUCT_PACKAGES += \
     libbokeh_gaussian_adapter \
     libbokeh_gaussian_cap \
     libbt-sprd_suite \
+    libbt-vendor \
     libcam_ipmpro \
     libcam_otp_parser \
     libcambr \
