@@ -8,6 +8,7 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/app/anc_face_unlock/anc_model_file:$(TARGET_COPY_OUT_VENDOR)/app/anc_face_unlock/anc_model_file \
     vendor/samsung/gta4lve/proprietary/vendor/app/anc_face_unlock/panorama_anc:$(TARGET_COPY_OUT_VENDOR)/app/anc_face_unlock/panorama_anc \
+    vendor/samsung/gta4lve/proprietary/vendor/bin/hw/rild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/rild \
     vendor/samsung/gta4lve/proprietary/vendor/bin/power/backlight/readme:$(TARGET_COPY_OUT_VENDOR)/bin/power/backlight/readme \
     vendor/samsung/gta4lve/proprietary/vendor/bin/power/cpu/dvfs/readme:$(TARGET_COPY_OUT_VENDOR)/bin/power/cpu/dvfs/readme \
     vendor/samsung/gta4lve/proprietary/vendor/bin/power/cpu/fix_freq/readme:$(TARGET_COPY_OUT_VENDOR)/bin/power/cpu/fix_freq/readme \
@@ -419,6 +420,7 @@ PRODUCT_PACKAGES += \
     libdeflicker \
     libdfa \
     libflash \
+    libfloatingfeature \
     libgnssmgt \
     libgyrostab \
     libhwc2on1adapter \
@@ -447,10 +449,12 @@ PRODUCT_PACKAGES += \
     libportrait_scene_cap \
     libportrait_scene_prev \
     libpowerhal_cli \
+    libprotobuf-cpp-full-3.9.1 \
     libremosaic_wrapper \
     libremosaiclib \
     libsecnativefeature \
     libsecure_storage \
+    libsemnativecarrierfeature \
     libsensor_n29_c8490_rear_dmegc \
     libsensor_n29_gc5035_front_cxt \
     libsensor_n29_gc8034_rear_cxt \
@@ -508,12 +512,17 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss@2.1-impl \
     vendor.samsung.hardware.gnss@2.0-impl \
     libSecC2ComponentStore \
+    libSemDataProps \
+    libSemTelephonyProps \
     libanc_faceid \
     libcamperf \
     libengbt \
+    libengmode_client \
     libgrdm \
     libhwc2onfbadapter \
     libkernelbootcp.trusty \
+    libril_sem \
+    libsec-ril \
     libstork_shared \
     libulk_ancbase \
     libvkmanager_vendor \
@@ -521,6 +530,9 @@ PRODUCT_PACKAGES += \
     power.sprd \
     vendor.samsung.hardware.gnss@2.0 \
     vendor.samsung.hardware.miscpower@2.0 \
+    vendor.samsung.hardware.radio.bridge@2.0 \
+    vendor.samsung.hardware.radio.bridge@2.1 \
+    vendor.samsung.hardware.radio.channel@2.0 \
     vendor.samsung.hardware.security.drk@2.0 \
     vendor.samsung.hardware.security.vaultkeeper@2.0 \
     3d_lut.xml \
@@ -539,6 +551,8 @@ PRODUCT_PACKAGES += \
     sec_c2_manifest_default.xml \
     vaultkeeper_manifest.xml \
     vendor.samsung.hardware.hqm@1.0-manifest.xml \
+    vendor.samsung.hardware.radio_manifest_1_30.xml \
+    vendor.samsung.hardware.sehradio_manifest_1_30.xml \
     vendor.samsung.hardware.wifi.hostapd.xml \
     vendor.samsung.hardware.wifi@2.0-service.xml \
     vendor.sprd.hardware.thermal@2.0-service.xml \
@@ -568,7 +582,6 @@ PRODUCT_PACKAGES += \
     android.hardware.power.stats@1.0-service.mock \
     android.hardware.wifi@1.0-service \
     interfaces.factoryInterface@1.0-service \
-    rild_ums \
     samsung.software.media.c2@1.0-service \
     vendor.samsung.hardware.gnss@2.0-service \
     vendor.samsung.hardware.hqm@1.0-service \
