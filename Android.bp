@@ -3062,6 +3062,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libcodec2_vndk.so",
             ],
             shared_libs: [
+                "libui_shim",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.media.bufferpool@2.0",
@@ -3088,6 +3089,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vndk.so",
             ],
             shared_libs: [
+                "libui_shim",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.media.bufferpool@2.0",
