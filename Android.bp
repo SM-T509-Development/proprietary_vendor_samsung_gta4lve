@@ -1187,7 +1187,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/vendor.sprd.hardware.trusty@1.0-impl.so",
             ],
             shared_libs: [
-                "libclang_rt.ubsan_standalone-aarch64-android",
+                "libclang_rt.ubsan_standalone",
                 "liblog",
                 "libcutils",
                 "libutils",
@@ -3050,7 +3050,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_vndk",
+    name: "libcodec2_vndk_vendor",
+    stem: "libcodec2_vndk",
     owner: "samsung",
     strip: {
         none: true,
@@ -6780,7 +6781,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhidlmemory",
                 "liblog",
-                "libprotobuf-cpp-lite-3.9.1",
+                "libprotobuf-cpp-lite-3.9.1-vendorcompat",
                 "libutils",
                 "libc++",
                 "libc",
@@ -6916,7 +6917,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@3.0",
                 "android.hardware.media.bufferpool@2.0",
                 "libcodec2_hidl@1.0",
-                "libcodec2_vndk",
+                "libcodec2_vndk_vendor",
                 "libbase",
                 "libbinder",
                 "libcutils",
@@ -7261,7 +7262,7 @@ cc_prebuilt_library_shared {
                 "libfloatingfeature",
                 "libsemnativecarrierfeature",
                 "libc++",
-                "libprotobuf-cpp-full-3.9.1",
+                "libprotobuf-cpp-full-3.9.1-vendorcompat",
                 "libc",
                 "libm",
                 "libdl",
@@ -8194,7 +8195,7 @@ cc_prebuilt_binary {
                 "android.hardware.media.c2@1.1",
                 "libcodec2_hidl@1.0",
                 "libcodec2_hidl@1.1",
-                "libcodec2_vndk",
+                "libcodec2_vndk_vendor",
                 "libhidlbase",
                 "libavservices_minijail_vendor",
                 "libbinder",
@@ -8389,7 +8390,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/vendor.sprd.hardware.trusty@1.0-service",
             ],
             shared_libs: [
-                "libclang_rt.ubsan_standalone-aarch64-android",
+                "libclang_rt.ubsan_standalone",
                 "liblog",
                 "libcutils",
                 "libutils",

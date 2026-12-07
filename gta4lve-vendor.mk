@@ -386,7 +386,7 @@ PRODUCT_PACKAGES += \
     libcampm \
     libcamsensor \
     libceres_online \
-    libcodec2_vndk \
+    libcodec2_vndk_vendor \
     libcppdrv \
     libdav1d \
     libdeflicker \
