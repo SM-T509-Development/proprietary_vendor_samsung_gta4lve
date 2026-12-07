@@ -218,254 +218,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.audio.effect@2.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.audio.effect@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libeffects",
-                "libfmq",
-                "libhidlbase",
-                "libhidlmemory",
-                "liblog",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0",
-                "android.hardware.audio.common@2.0",
-                "android.hardware.audio.common@2.0-util",
-                "android.hardware.audio.effect@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.audio.effect@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libeffects",
-                "libfmq",
-                "libhidlbase",
-                "libhidlmemory",
-                "liblog",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0",
-                "android.hardware.audio.common@2.0",
-                "android.hardware.audio.common@2.0-util",
-                "android.hardware.audio.effect@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.audio.effect@6.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libeffects",
-                "libfmq",
-                "libhidlbase",
-                "libhidlmemory",
-                "liblog",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0",
-                "android.hardware.audio.common@6.0",
-                "android.hardware.audio.common@6.0-util",
-                "android.hardware.audio.effect@6.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libeffects",
-                "libfmq",
-                "libhidlbase",
-                "libhidlmemory",
-                "liblog",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0",
-                "android.hardware.audio.common@6.0",
-                "android.hardware.audio.common@6.0-util",
-                "android.hardware.audio.effect@6.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.audio@2.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.audio@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libmedia_helper-v30",
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libmedia_helper",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio@2.0",
-                "android.hardware.audio.common@2.0",
-                "android.hardware.audio.common@2.0-util",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.audio@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libmedia_helper-v30",
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libmedia_helper",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio@2.0",
-                "android.hardware.audio.common@2.0",
-                "android.hardware.audio.common@2.0-util",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.audio@6.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.audio@6.0-impl.so",
-            ],
-            shared_libs: [
-                "libmedia_helper-v30",
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libmedia_helper",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio@6.0",
-                "android.hardware.audio.common@6.0",
-                "android.hardware.audio.common@6.0-util",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.audio@6.0-impl.so",
-            ],
-            shared_libs: [
-                "libmedia_helper-v30",
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libmedia_helper",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio@6.0",
-                "android.hardware.audio.common@6.0",
-                "android.hardware.audio.common@6.0-util",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "android.hardware.graphics.allocator@4.0-impl-arm",
     owner: "samsung",
     strip: {
@@ -580,6 +332,190 @@ cc_prebuilt_library_shared {
                 "libgralloctypes",
                 "libdrm",
                 "android.hardware.graphics.mapper@4.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "audio.bluetooth.default",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/hw/audio.bluetooth.default.so",
+            ],
+            shared_libs: [
+                "android.hardware.bluetooth.audio@2.0",
+                "libaudioutils",
+                "libbase",
+                "libbluetooth_audio_session",
+                "libcutils",
+                "libfmq",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/audio.bluetooth.default.so",
+            ],
+            shared_libs: [
+                "android.hardware.bluetooth.audio@2.0",
+                "libaudioutils",
+                "libbase",
+                "libbluetooth_audio_session",
+                "libcutils",
+                "libfmq",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "audio.primary.default",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/hw/audio.primary.default.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/audio.primary.default.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "audio.r_submix.default",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/hw/audio.r_submix.default.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmedia_helper",
+                "libnbaio_mono",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/audio.r_submix.default.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmedia_helper",
+                "libnbaio_mono",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "audio.usb.default",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/hw/audio.usb.default.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libtinyalsa",
+                "libaudioutils",
+                "libalsautils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/audio.usb.default.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libtinyalsa",
+                "libaudioutils",
+                "libalsautils",
                 "libc++",
                 "libc",
                 "libm",
@@ -1858,41 +1794,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "lib_SoundAlive_3DPosition_ver202",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/lib_SoundAlive_3DPosition_ver202.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libm",
-                "libdl",
-                "liblog",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/lib_SoundAlive_3DPosition_ver202.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libm",
-                "libdl",
-                "liblog",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libae",
     owner: "samsung",
     strip: {
@@ -2241,6 +2142,55 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbluetooth_audio_session",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libbluetooth_audio_session.so",
+            ],
+            shared_libs: [
+                "android.hardware.bluetooth.audio@2.0",
+                "libbase",
+                "libcutils",
+                "libfmq",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbluetooth_audio_session.so",
+            ],
+            shared_libs: [
+                "android.hardware.bluetooth.audio@2.0",
+                "libbase",
+                "libcutils",
+                "libfmq",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -2938,6 +2888,45 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libcamperf",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libcamperf.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libcamperf.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libcampm",
     owner: "samsung",
     strip: {
@@ -3049,148 +3038,6 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcodec2_hidl@1.0",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libcodec2_hidl@1.0.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.bufferqueue@1.0",
-                "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0",
-                "android.hardware.media@1.0",
-                "android.hardware.media.bufferpool@2.0",
-                "android.hardware.media.c2@1.0",
-                "android.hardware.media.omx@1.0",
-                "libbase",
-                "libcodec2",
-                "libcodec2_vndk",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libstagefright_bufferpool@2.0.1",
-                "libui",
-                "libutils",
-                "libstagefright_bufferqueue_helper",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl@1.0.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.bufferqueue@1.0",
-                "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0",
-                "android.hardware.media@1.0",
-                "android.hardware.media.bufferpool@2.0",
-                "android.hardware.media.c2@1.0",
-                "android.hardware.media.omx@1.0",
-                "libbase",
-                "libcodec2",
-                "libcodec2_vndk",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libstagefright_bufferpool@2.0.1",
-                "libui",
-                "libutils",
-                "libstagefright_bufferqueue_helper",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcodec2_hidl@1.1",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libcodec2_hidl@1.1.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.bufferqueue@1.0",
-                "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0",
-                "android.hardware.media@1.0",
-                "android.hardware.media.bufferpool@2.0",
-                "android.hardware.media.c2@1.0",
-                "android.hardware.media.c2@1.1",
-                "android.hardware.media.omx@1.0",
-                "libbase",
-                "libcodec2",
-                "libcodec2_hidl@1.0",
-                "libcodec2_vndk",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libstagefright_bufferpool@2.0.1",
-                "libui",
-                "libutils",
-                "libstagefright_bufferqueue_helper",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl@1.1.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.bufferqueue@1.0",
-                "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0",
-                "android.hardware.media@1.0",
-                "android.hardware.media.bufferpool@2.0",
-                "android.hardware.media.c2@1.0",
-                "android.hardware.media.c2@1.1",
-                "android.hardware.media.omx@1.0",
-                "libbase",
-                "libcodec2",
-                "libcodec2_hidl@1.0",
-                "libcodec2_vndk",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libstagefright_bufferpool@2.0.1",
-                "libui",
-                "libutils",
-                "libstagefright_bufferqueue_helper",
-                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -4158,7 +4005,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liblte",
+    name: "libmedia_helper-v30",
     owner: "samsung",
     strip: {
         none: true,
@@ -4166,29 +4013,27 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/liblte.so",
+                "proprietary/vendor/lib/libmedia_helper-v30.so",
             ],
             shared_libs: [
-                "libc",
                 "libutils",
-                "libcutils",
                 "liblog",
-                "libm",
                 "libc++",
+                "libc",
+                "libm",
                 "libdl",
             ],
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/liblte.so",
+                "proprietary/vendor/lib64/libmedia_helper-v30.so",
             ],
             shared_libs: [
-                "libc",
                 "libutils",
-                "libcutils",
                 "liblog",
-                "libm",
                 "libc++",
+                "libc",
+                "libm",
                 "libdl",
             ],
         },
@@ -4661,6 +4506,43 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libz",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libprotobuf-cpp-lite-3.9.1",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libprotobuf-cpp-lite-3.9.1.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libprotobuf-cpp-lite-3.9.1.so",
+            ],
+            shared_libs: [
                 "liblog",
                 "libc++",
                 "libc",
@@ -6698,35 +6580,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.audio.common@6.0-util",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/android.hardware.audio.common@6.0-util.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libhidlbase",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio.common@6.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "audio.primary.ums512",
     owner: "samsung",
     strip: {
@@ -6757,31 +6610,6 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "awinic.audio.effect",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/awinic.audio.effect.so",
-            ],
-            shared_libs: [
-                "libdl",
-                "liblog",
-                "libc",
-                "libm",
             ],
         },
     },
@@ -6878,101 +6706,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libengpc_adapt",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libengpc_adapt.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libnavcore",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libnavcore.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libpower",
-                "libm",
-                "libui",
-                "libc++",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libstagefright_omx_vendor",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libstagefright_omx_vendor.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder",
-                "libmedia_omx",
-                "libutils",
-                "liblog",
-                "libui",
-                "libcutils",
-                "libstagefright_foundation",
-                "libstagefright_bufferqueue_helper_vendor",
-                "libstagefright_xmlparser",
-                "libhidlbase",
-                "libhidlmemory",
-                "libvndksupport",
-                "android.hardware.media.omx@1.0",
-                "android.hardware.graphics.bufferqueue@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libtinycompress_util",
     owner: "samsung",
     strip: {
@@ -7026,22 +6759,29 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.audio.common@2.0-util",
+    name: "libwvhidl",
     owner: "samsung",
     strip: {
         none: true,
     },
     target: {
-        android_arm64: {
+        android_arm: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.audio.common@2.0-util.so",
+                "proprietary/vendor/lib/libwvhidl.so",
             ],
             shared_libs: [
-                "liblog",
-                "libutils",
+                "android.hardware.drm@1.0",
+                "android.hardware.drm@1.1",
+                "android.hardware.drm@1.2",
+                "android.hardware.drm@1.3",
+                "android.hidl.memory@1.0",
+                "libbase",
+                "libcrypto",
                 "libhidlbase",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio.common@2.0",
+                "libhidlmemory",
+                "liblog",
+                "libprotobuf-cpp-lite-3.9.1",
+                "libutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -7049,7 +6789,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
@@ -7253,7 +6993,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libanc_faceid",
+    name: "libavservices_minijail_vendor",
     owner: "samsung",
     strip: {
         none: true,
@@ -7261,14 +7001,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libanc_faceid.so",
+                "proprietary/vendor/lib64/libavservices_minijail_vendor.so",
             ],
             shared_libs: [
-                "libulk_ancbase",
-                "liblog",
+                "libbase",
+                "libminijail",
+                "libc++",
+                "libc",
                 "libm",
                 "libdl",
-                "libc",
             ],
         },
     },
@@ -7278,7 +7019,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcamperf",
+    name: "libclang_rt.ubsan_standalone-aarch64-android",
     owner: "samsung",
     strip: {
         none: true,
@@ -7286,15 +7027,12 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcamperf.so",
+                "proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so",
             ],
             shared_libs: [
-                "liblog",
-                "libutils",
-                "libc++",
                 "libc",
-                "libm",
                 "libdl",
+                "liblog",
             ],
         },
     },
@@ -7362,30 +7100,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgrdm",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgrdm.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libm",
-                "libdl",
-                "liblog",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libhwc2onfbadapter",
     owner: "samsung",
     strip: {
@@ -7429,6 +7143,33 @@ cc_prebuilt_library_shared {
                 "libc++",
                 "libc",
                 "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "liblte",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/liblte.so",
+            ],
+            shared_libs: [
+                "libc",
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libm",
+                "libc++",
                 "libdl",
             ],
         },
@@ -7558,30 +7299,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libulk_ancbase",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libulk_ancbase.so",
-            ],
-            shared_libs: [
-                "libm",
-                "liblog",
-                "libdl",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libvkmanager_vendor",
     owner: "samsung",
     strip: {
@@ -7690,34 +7407,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.samsung.hardware.miscpower@2.0",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.samsung.hardware.miscpower@2.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.samsung.hardware.radio.bridge@2.0",
     owner: "samsung",
     strip: {
@@ -7786,34 +7475,6 @@ cc_prebuilt_library_shared {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.samsung.hardware.security.drk@2.0",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.samsung.hardware.security.drk@2.0.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -7942,15 +7603,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.samsung.hardware.hqm@1.0-manifest.xml",
-    owner: "samsung",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.samsung.hardware.hqm@1.0-manifest.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "vendor.samsung.hardware.radio_manifest_1_30.xml",
     owner: "samsung",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_1_30.xml",
@@ -7992,62 +7644,6 @@ prebuilt_etc_xml {
     src: "proprietary/vendor/etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "applypatch",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/applypatch",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcrypto",
-                "liblog",
-                "libz",
-                "libziparchive",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "audiodumpclient",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/audiodumpclient",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
     soc_specific: true,
 }
 
@@ -8199,86 +7795,6 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dcxsrv",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/dcxsrv",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "engpc",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/engpc",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libengpc_adapt",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "engpcctl",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/engpcctl",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libengpcctl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "enhance_test",
     owner: "samsung",
     target: {
@@ -8311,46 +7827,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "factorytest",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/factorytest",
-            ],
-            shared_libs: [
-                "libhardware",
-                "libhardware_legacy",
-                "libtinyalsa",
-                "libcutils",
-                "liblog",
-                "libbase",
-                "libnetutils",
-                "libutils",
-                "libbinder",
-                "libhidlbase",
-                "libhidltransport",
-                "libhwbinder",
-                "android.hardware.sensors@1.0",
-                "libmemion",
-                "android.hardware.wifi@1.0",
-                "libwpa_client",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "flush_slog_modem",
     owner: "samsung",
     target: {
@@ -8363,32 +7839,6 @@ cc_prebuilt_binary {
                 "libcutils",
                 "liblog",
                 "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fsdbg_vendor",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/fsdbg_vendor",
-            ],
-            shared_libs: [
-                "libc",
-                "libcutils",
-                "libz",
-                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -8424,14 +7874,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "hal.json",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/hal.json",
-    filename: "hal.json",
     soc_specific: true,
 }
 
@@ -8707,41 +8149,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "interfaces.factoryInterface@1.0-service",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/interfaces.factoryInterface@1.0-service",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libbinder",
-                "liblog",
-                "libFactoryHALCommon",
-                "interfaces.factoryInterface@1.0",
-                "interfaces.factoryAta@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "rild",
     owner: "samsung",
     target: {
@@ -8830,130 +8237,6 @@ cc_prebuilt_binary {
                 "android.hardware.gnss@2.0",
                 "android.hardware.gnss@2.1",
                 "vendor.samsung.hardware.gnss@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.hqm@1.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung.hardware.hqm@1.0-service",
-            ],
-            shared_libs: [
-                "libhqm_hwparam",
-                "libhidlbase",
-                "libutils",
-                "liblog",
-                "vendor.samsung.hardware.hqm@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.miscpower@2.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung.hardware.miscpower@2.0-service",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "vendor.samsung.hardware.miscpower@2.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.security.drk@2.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung.hardware.security.drk@2.0-service",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "vendor.samsung.hardware.security.drk@2.0",
-                "libdk_vnd_service_core",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.security.sem@1.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung.hardware.security.sem@1.0-service",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libsec_semHalTlc",
-                "vendor.samsung.hardware.security.sem@1.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -9161,107 +8444,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "hwsim.json",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/hwsim.json",
-    filename: "hwsim.json",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "hwsim_case.json",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/hwsim_case.json",
-    filename: "hwsim_case.json",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "idlestat",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/idlestat",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "iod",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/iod",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "iwnpi",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/iwnpi",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "json1_default.json",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/json1_default.json",
-    filename: "json1_default.json",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "modem_control",
     owner: "samsung",
@@ -9319,809 +8501,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "nhMonitorCtrl",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/nhMonitorCtrl",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "oem.json",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/oem.json",
-    filename: "oem.json",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "phasecheckserver",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/phasecheckserver",
-            ],
-            shared_libs: [
-                "libutils",
-                "libbinder",
-                "liblog",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/backlight/readme",
-    filename: "readme",
-    sub_dir: "power/backlight",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/cpu/dvfs/readme",
-    filename: "readme",
-    sub_dir: "power/cpu/dvfs",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fix_cpu_freq",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/cpu/fix_freq/fix_cpu_freq",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/cpu/fix_freq",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/cpu/fix_freq/readme",
-    filename: "readme",
-    sub_dir: "power/cpu/fix_freq",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/cpu/hotplug/readme",
-    filename: "readme",
-    sub_dir: "power/cpu/hotplug",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "lit_cpu_freq",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/cpu/lit_freq/lit_cpu_freq",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/cpu/lit_freq",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/cpu/lit_freq/readme",
-    filename: "readme",
-    sub_dir: "power/cpu/lit_freq",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "cpu_loading",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/cpu/loading/cpu_loading",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/cpu/loading",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/cpu/loading/readme",
-    filename: "readme",
-    sub_dir: "power/cpu/loading",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "cpu_trans_table",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/cpu/trans_table/cpu_trans_table",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/cpu/trans_table",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/cpu/trans_table/readme",
-    filename: "readme",
-    sub_dir: "power/cpu/trans_table",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/ddr/bm/readme",
-    filename: "readme",
-    sub_dir: "power/ddr/bm",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "ddr_bm",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/ddr/bm/tool/ddr_bm",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/ddr/bm/tool",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "ddr_bm_log",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/power/ddr/bm/tool/ddr_bm_log",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/ddr/bm/tool",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "sharkl5Pro_cm4_disable_smart_light.bin",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/ddr/bm/tool/sharkl5Pro_cm4_disable_smart_light.bin",
-    filename: "sharkl5Pro_cm4_disable_smart_light.bin",
-    sub_dir: "power/ddr/bm/tool",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fix_ddr_freq",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/ddr/fix_freq/fix_ddr_freq",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/ddr/fix_freq",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/ddr/fix_freq/readme",
-    filename: "readme",
-    sub_dir: "power/ddr/fix_freq",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "ddr_loading",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/ddr/loading/ddr_loading",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/ddr/loading",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/ddr/loading/readme",
-    filename: "readme",
-    sub_dir: "power/ddr/loading",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "ddr_trans_table",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/ddr/trans_table/ddr_trans_table",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/ddr/trans_table",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/ddr/trans_table/readme",
-    filename: "readme",
-    sub_dir: "power/ddr/trans_table",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fps_sf",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/power/frame/fps_sf",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/frame",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/frame/readme",
-    filename: "readme",
-    sub_dir: "power/frame",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fix_gpu_freq",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/gpu/fix_freq/fix_gpu_freq",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/gpu/fix_freq",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/gpu/fix_freq/readme",
-    filename: "readme",
-    sub_dir: "power/gpu/fix_freq",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "gpu_loading",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/gpu/loading/gpu_loading",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/gpu/loading",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/gpu/loading/readme",
-    filename: "readme",
-    sub_dir: "power/gpu/loading",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "gpu_trans_table",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/gpu/trans_table/gpu_trans_table",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/gpu/trans_table",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/gpu/trans_table/readme",
-    filename: "readme",
-    sub_dir: "power/gpu/trans_table",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "interrupt",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/interrupt/interrupt",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/interrupt",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/interrupt/readme",
-    filename: "readme",
-    sub_dir: "power/interrupt",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/loadings/readme",
-    filename: "readme",
-    sub_dir: "power/loadings",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/paras/readme",
-    filename: "readme",
-    sub_dir: "power/paras",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "paras",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/paras/tool/paras",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/paras/tool",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/tops/readme",
-    filename: "readme",
-    sub_dir: "power/tops",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "tops",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/power/tops/tops",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "power/tops",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "readme",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/power/total/readme",
-    filename: "readme",
-    sub_dir: "power/total",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "refnotify",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/refnotify",
-            ],
-            shared_libs: [
-                "libhardware_legacy",
-                "libexpat",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "rpmbserver",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/rpmbserver",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "sprdstorageproxyd",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/sprdstorageproxyd",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libtrusty",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "srtd",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/srtd",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libatci",
-                "libsysutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "storkd",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/storkd",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "systemDebuggerd",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/systemDebuggerd",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "tee_rpc",
     owner: "samsung",
     target: {
@@ -10137,52 +8516,6 @@ cc_prebuilt_binary {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "tsupplicant",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/tsupplicant",
-            ],
-            shared_libs: [
-                "libtrusty",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "uniber",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/uniber",
             ],
         },
     },
@@ -10245,66 +8578,6 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.security.widevine.keyprov@1.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/vendor.samsung.hardware.security.widevine.keyprov@1.0-service",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libbase",
-                "libutils",
-                "libhardware",
-                "libhidlbase",
-                "vendor.samsung.hardware.security.widevine.keyprov@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "wvkprov",
-    owner: "samsung",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/wvkprov",
-            ],
-            shared_libs: [
-                "libdl",
-                "libcrypto",
-                "libcutils",
-                "libtrusty",
-                "libmemion",
-                "liboemcrypto",
-                "liblog",
-                "libc",
-                "libm",
-            ],
-        },
-    },
-    compile_multilib: "32",
     strip: {
         none: true,
     },

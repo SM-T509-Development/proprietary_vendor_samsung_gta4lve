@@ -103,7 +103,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/fstab.factorytest:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.factorytest \
     vendor/samsung/gta4lve/proprietary/vendor/etc/fstab.ramplus:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.ramplus \
     vendor/samsung/gta4lve/proprietary/vendor/etc/hearing_aid_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hearing_aid_audio_policy_configuration.xml \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/hqm_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hqm_device.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/imsUserAgent.xml:$(TARGET_COPY_OUT_VENDOR)/etc/imsUserAgent.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.audio.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service.unisoc.rc \
@@ -145,11 +144,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/tsupplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tsupplicant.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vaultkeeper_common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vaultkeeper_common.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.gnss@2.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.hqm@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.hqm@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.miscpower@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.miscpower@2.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.drk@2.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.sem@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.sem@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.widevine.keyprov@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.widevine.keyprov@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc \
@@ -329,12 +323,12 @@ PRODUCT_PACKAGES += \
     arm.graphics-V2-ndk \
     arm.graphics-V2-ndk_platform \
     libGLES_mali \
-    android.hardware.audio.effect@2.0-impl \
-    android.hardware.audio.effect@6.0-impl \
-    android.hardware.audio@2.0-impl \
-    android.hardware.audio@6.0-impl \
     android.hardware.graphics.allocator@4.0-impl-arm \
     android.hardware.graphics.mapper@4.0-impl-arm \
+    audio.bluetooth.default \
+    audio.primary.default \
+    audio.r_submix.default \
+    audio.usb.default \
     camera.ums512 \
     dpu.ums512 \
     enhance.ums512 \
@@ -362,7 +356,6 @@ PRODUCT_PACKAGES += \
     libWhite_point_shift \
     libXMPCore \
     libXMPFiles \
-    lib_SoundAlive_3DPosition_ver202 \
     libae \
     libae3.x \
     libaf3.2 \
@@ -373,6 +366,7 @@ PRODUCT_PACKAGES += \
     libawb \
     libawb1 \
     libawb3.2 \
+    libbluetooth_audio_session \
     libbokeh_depth \
     libbokeh_depth_adapter \
     libbokeh_gaussian \
@@ -388,11 +382,10 @@ PRODUCT_PACKAGES += \
     libcamdrv \
     libcamlpt \
     libcamoem \
+    libcamperf \
     libcampm \
     libcamsensor \
     libceres_online \
-    libcodec2_hidl@1.0 \
-    libcodec2_hidl@1.1 \
     libcodec2_vndk \
     libcppdrv \
     libdav1d \
@@ -416,7 +409,7 @@ PRODUCT_PACKAGES += \
     liblcswbxml2 \
     liblightportrait \
     liblsc \
-    liblte \
+    libmedia_helper-v30 \
     libmemion \
     libmempool \
     libmfnr \
@@ -429,6 +422,7 @@ PRODUCT_PACKAGES += \
     libportrait_scene_prev \
     libpowerhal_cli \
     libprotobuf-cpp-full-3.9.1 \
+    libprotobuf-cpp-lite-3.9.1 \
     libremosaic_wrapper \
     libremosaiclib \
     libsecnativefeature \
@@ -478,44 +472,36 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.trusty@1.0 \
     vendor.sprd.hardware.wcn@1.0 \
     vendor.unisoc.hardware.power-V1-ndk_platform \
-    android.hardware.audio.common@6.0-util \
     audio.primary.ums512 \
-    awinic.audio.effect \
     libalsa_utils \
     libaudiodump \
     libaudiomiscctl \
-    libengpc_adapt \
-    libnavcore \
-    libstagefright_omx_vendor \
     libtinycompress_util \
     libunisocpreprocessing \
-    android.hardware.audio.common@2.0-util \
+    libwvhidl \
     android.hardware.graphics.composer@2.1-v30 \
     android.hardware.gnss@2.1-impl \
     vendor.samsung.hardware.gnss@2.0-impl \
     libSecC2ComponentStore \
     libSemDataProps \
     libSemTelephonyProps \
-    libanc_faceid \
-    libcamperf \
+    libavservices_minijail_vendor \
+    libclang_rt.ubsan_standalone-aarch64-android \
     libengbt \
     libengmode_client \
-    libgrdm \
     libhwc2onfbadapter \
     libkernelbootcp.trusty \
+    liblte \
     libril_sem \
     libsec-ril \
     libstork_shared \
-    libulk_ancbase \
     libvkmanager_vendor \
     libvkservice \
     power.sprd \
     vendor.samsung.hardware.gnss@2.0 \
-    vendor.samsung.hardware.miscpower@2.0 \
     vendor.samsung.hardware.radio.bridge@2.0 \
     vendor.samsung.hardware.radio.bridge@2.1 \
     vendor.samsung.hardware.radio.channel@2.0 \
-    vendor.samsung.hardware.security.drk@2.0 \
     vendor.samsung.hardware.security.vaultkeeper@2.0 \
     android.hardware.gatekeeper@1.0-service.trusty.xml \
     android.hardware.power.stats@1.0-service-mock.xml \
@@ -526,29 +512,20 @@ PRODUCT_PACKAGES += \
     manifest_trusty.xml \
     sec_c2_manifest_default.xml \
     vaultkeeper_manifest.xml \
-    vendor.samsung.hardware.hqm@1.0-manifest.xml \
     vendor.samsung.hardware.radio_manifest_1_30.xml \
     vendor.samsung.hardware.sehradio_manifest_1_30.xml \
     vendor.samsung.hardware.wifi.hostapd.xml \
     vendor.samsung.hardware.wifi@2.0-service.xml \
     vendor.sprd.hardware.thermal@2.0-service.xml \
-    applypatch \
-    audiodumpclient \
     btools \
     connmgr \
     connmgr_cli \
     cp_diskserver \
     cp_dump_dbg \
     create_factory_efs_file \
-    dcxsrv \
-    engpc \
-    engpcctl \
     enhance_test \
-    factorytest \
     flush_slog_modem \
-    fsdbg_vendor \
     gpsd \
-    hal.json \
     android.hardware.audio.service \
     android.hardware.bluetooth@1.1-service.unisoc \
     android.hardware.drm@1.3-service.widevine \
@@ -557,81 +534,20 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.3-service \
     android.hardware.power.stats@1.0-service.mock \
     android.hardware.wifi@1.0-service \
-    interfaces.factoryInterface@1.0-service \
     rild \
     samsung.software.media.c2@1.0-service \
     vendor.samsung.hardware.gnss@2.0-service \
-    vendor.samsung.hardware.hqm@1.0-service \
-    vendor.samsung.hardware.miscpower@2.0-service \
-    vendor.samsung.hardware.security.drk@2.0-service \
-    vendor.samsung.hardware.security.sem@1.0-service \
     vendor.sprd.hardware.broadcastradio@2.0-service \
     vendor.sprd.hardware.connmgr@1.0-service \
     vendor.sprd.hardware.enhance@1.0-service \
     vendor.sprd.hardware.thermal@2.0-service \
     vendor.sprd.hardware.trusty@1.0-service \
     vendor.sprd.hardware.wcn@1.0-service \
-    hwsim.json \
-    hwsim_case.json \
-    idlestat \
-    iod \
-    iwnpi \
-    json1_default.json \
     modem_control \
     modem_ctrl_dbg \
-    nhMonitorCtrl \
-    oem.json \
-    phasecheckserver \
-    readme \
-    readme \
-    fix_cpu_freq \
-    readme \
-    readme \
-    lit_cpu_freq \
-    readme \
-    cpu_loading \
-    readme \
-    cpu_trans_table \
-    readme \
-    readme \
-    ddr_bm \
-    ddr_bm_log \
-    sharkl5Pro_cm4_disable_smart_light.bin \
-    fix_ddr_freq \
-    readme \
-    ddr_loading \
-    readme \
-    ddr_trans_table \
-    readme \
-    fps_sf \
-    readme \
-    fix_gpu_freq \
-    readme \
-    gpu_loading \
-    readme \
-    gpu_trans_table \
-    readme \
-    interrupt \
-    readme \
-    readme \
-    readme \
-    paras \
-    readme \
-    tops \
-    readme \
-    refnotify \
-    rpmbserver \
-    sprdstorageproxyd \
-    srtd \
-    storkd \
-    systemDebuggerd \
     tee_rpc \
-    tsupplicant \
-    uniber \
     vaultkeeperd \
-    vendor.samsung.hardware.security.vaultkeeper@2.0-service \
-    vendor.samsung.hardware.security.widevine.keyprov@1.0-service \
-    wvkprov
+    vendor.samsung.hardware.security.vaultkeeper@2.0-service
 
 PRODUCT_PACKAGES += \
     vendor_lib_libOpenCL_so \
