@@ -387,6 +387,8 @@ PRODUCT_PACKAGES += \
     libcampm \
     libcamsensor \
     libceres_online \
+    libcodec2_hidl@1.0_vendor \
+    libcodec2_hidl@1.1_vendor \
     libcodec2_vndk_vendor \
     libcppdrv \
     libdav1d \
