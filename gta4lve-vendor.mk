@@ -318,6 +318,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/usr/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
 
 PRODUCT_PACKAGES += \
+    android.hardware.power-V1-ndk_platform_vendor \
     arm.graphics-V1-ndk \
     arm.graphics-V1-ndk_platform \
     arm.graphics-V2-ndk \

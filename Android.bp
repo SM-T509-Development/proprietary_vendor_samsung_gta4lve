@@ -10,6 +10,44 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
+    name: "android.hardware.power-V1-ndk_platform_vendor",
+    stem: "android.hardware.power-V1-ndk_platform",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/android.hardware.power-V1-ndk_platform.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.power-V1-ndk_platform.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "arm.graphics-V1-ndk",
     owner: "samsung",
     strip: {
@@ -4451,7 +4489,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libbinder",
                 "libbinder_ndk",
-                "android.hardware.power-V1-ndk_platform",
+                "android.hardware.power-V1-ndk_platform_vendor",
                 "vendor.unisoc.hardware.power-V1-ndk_platform",
                 "libc++",
                 "libc",
@@ -4469,7 +4507,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libbinder",
                 "libbinder_ndk",
-                "android.hardware.power-V1-ndk_platform",
+                "android.hardware.power-V1-ndk_platform_vendor",
                 "vendor.unisoc.hardware.power-V1-ndk_platform",
                 "libc++",
                 "libc",
@@ -6555,7 +6593,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/vendor.unisoc.hardware.power-V1-ndk_platform.so",
             ],
             shared_libs: [
-                "android.hardware.power-V1-ndk_platform",
+                "android.hardware.power-V1-ndk_platform_vendor",
                 "libbinder_ndk",
                 "libc++",
                 "libc",
@@ -6568,7 +6606,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.unisoc.hardware.power-V1-ndk_platform.so",
             ],
             shared_libs: [
-                "android.hardware.power-V1-ndk_platform",
+                "android.hardware.power-V1-ndk_platform_vendor",
                 "libbinder_ndk",
                 "libc++",
                 "libc",
