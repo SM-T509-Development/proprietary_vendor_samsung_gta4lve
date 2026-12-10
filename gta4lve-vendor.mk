@@ -111,7 +111,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.3-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.power.stats@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power.stats@1.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.wifi@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/camera.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/connmgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/connmgr.rc \
@@ -144,7 +143,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/tsupplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tsupplicant.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vaultkeeper_common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vaultkeeper_common.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.gnss@2.0-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.broadcastradio@2.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc \
@@ -465,7 +463,6 @@ PRODUCT_PACKAGES += \
     libvcm_n29_fp5510e \
     libverify \
     libwcn-vendor \
-    libwifi-hal \
     libyuv420_scaler \
     vendor.sprd.hardware.connmgr@1.0 \
     vendor.sprd.hardware.enhance@1.0 \
@@ -509,7 +506,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service.trusty.xml \
     android.hardware.power.stats@1.0-service-mock.xml \
     android.hardware.thermal@2.0-service.xml \
-    android.hardware.wifi@1.0-service.xml \
     manifest.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
     manifest_trusty.xml \
@@ -517,8 +513,6 @@ PRODUCT_PACKAGES += \
     vaultkeeper_manifest.xml \
     vendor.samsung.hardware.radio_manifest_1_30.xml \
     vendor.samsung.hardware.sehradio_manifest_1_30.xml \
-    vendor.samsung.hardware.wifi.hostapd.xml \
-    vendor.samsung.hardware.wifi@2.0-service.xml \
     vendor.sprd.hardware.thermal@2.0-service.xml \
     btools \
     connmgr \
@@ -536,7 +530,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@4.0-service \
     android.hardware.graphics.composer@2.3-service \
     android.hardware.power.stats@1.0-service.mock \
-    android.hardware.wifi@1.0-service \
     rild \
     samsung.software.media.c2@1.0-service \
     vendor.samsung.hardware.gnss@2.0-service \
