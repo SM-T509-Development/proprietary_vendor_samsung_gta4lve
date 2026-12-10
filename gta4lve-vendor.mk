@@ -110,7 +110,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service.trusty.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.3-service.rc \
-    vendor/samsung/gta4lve/proprietary/vendor/etc/init/android.hardware.power.stats@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power.stats@1.0-service.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/camera.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.rc \
     vendor/samsung/gta4lve/proprietary/vendor/etc/init/connmgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/connmgr.rc \
@@ -506,7 +505,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio.channel@2.0 \
     vendor.samsung.hardware.security.vaultkeeper@2.0 \
     android.hardware.gatekeeper@1.0-service.trusty.xml \
-    android.hardware.power.stats@1.0-service-mock.xml \
     android.hardware.thermal@2.0-service.xml \
     manifest.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
@@ -531,7 +529,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service.trusty \
     android.hardware.graphics.allocator@4.0-service \
     android.hardware.graphics.composer@2.3-service \
-    android.hardware.power.stats@1.0-service.mock \
     rild \
     samsung.software.media.c2@1.0-service \
     vendor.samsung.hardware.gnss@2.0-service \
