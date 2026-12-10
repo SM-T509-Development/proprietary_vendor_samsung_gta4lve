@@ -251,6 +251,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wcn/wifi_board_config_ce.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wcn/wifi_board_config_ce.ini \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wcn/wifi_board_config_fcc.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wcn/wifi_board_config_fcc.ini \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
+    vendor/samsung/gta4lve/proprietary/vendor/etc/wifi/vendor_hals/unisoc_wifi_hal_arm64.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/vendor_hals/unisoc_wifi_hal_arm64.xml \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi_board_config.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi_board_config.ini \
     vendor/samsung/gta4lve/proprietary/vendor/etc/wifi_board_config_aa.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi_board_config_aa.ini \
@@ -334,6 +335,7 @@ PRODUCT_PACKAGES += \
     gps.default \
     gsp.ums512 \
     hwcomposer.ums512 \
+    libwifi-hal-unisoc \
     sensors.ums512 \
     vendor.sprd.hardware.connmgr@1.0-impl \
     vendor.sprd.hardware.enhance@1.0-impl \
